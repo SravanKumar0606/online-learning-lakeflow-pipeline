@@ -1,5 +1,3 @@
-# online-learning-lakeflow-pipeline
-
 # Online Learning Enrollment Analytics Platform 🎓📊
 **Databricks Medallion Architecture | Lakeflow Spark Declarative Pipelines | SQL**
 
